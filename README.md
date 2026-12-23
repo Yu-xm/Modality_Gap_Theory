@@ -315,14 +315,6 @@ sh script/train/finetune_full.sh
 * `--data_path`: Path to your SFT JSON file.
 * **Memory Optimization:** The script uses DeepSpeed ZeRO-3 (`zero3.json`) to handle the memory requirements of the 8B model.
 
-# 📝 To Do
-
-- [ ] Release embedding quality detection code.
-- [ ] Refactor and optimize training code.
-- [ ] Release **ReVision** Pre-training data.
-- [ ] Release **ReVision** SFT data.
-- [ ] Release evaluation benchmarks.
-- [ ] Release **ReVision-8B** model weights.
 
 # 🖊️ Citation
 
